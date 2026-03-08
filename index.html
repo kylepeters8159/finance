@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>财经快讯 - 金融财经新闻</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">📈</span>
+                <span class="logo-text">财经快讯</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="active" data-category="all">首页</a></li>
+                <li><a href="#" data-category="stock">股票</a></li>
+                <li><a href="#" data-category="fund">基金</a></li>
+                <li><a href="#" data-category="forex">外汇</a></li>
+                <li><a href="#" data-category="crypto">数字货币</a></li>
+                <li><a href="#" data-category="macro">宏观经济</a></li>
+            </ul>
+            <div class="search-box">
+                <input type="text" placeholder="搜索新闻..." id="searchInput">
+                <button id="searchBtn">🔍</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 滚动新闻条 -->
+    <div class="ticker-bar">
+        <div class="ticker-content" id="tickerContent">
+            <span class="ticker-item up">上证指数 3,456.78 <i>+1.25%</i></span>
+            <span class="ticker-item down">深证成指 12,345.67 <i>-0.38%</i></span>
+            <span class="ticker-item up">创业板指 2,567.89 <i>+0.92%</i></span>
+            <span class="ticker-item up">恒生指数 21,345.00 <i>+0.56%</i></span>
+            <span class="ticker-item down">道琼斯 38,765.43 <i>-0.15%</i></span>
+            <span class="ticker-item up">纳斯达克 16,234.56 <i>+0.78%</i></span>
+            <span class="ticker-item up">美元/人民币 7.1234 <i>+0.03%</i></span>
+            <span class="ticker-item down">黄金 2,345.60 <i>-0.21%</i></span>
+            <span class="ticker-item up">比特币 67,890.00 <i>+2.35%</i></span>
+        </div>
+    </div>
+
+    <main class="container main-content">
+        <!-- 头条新闻 -->
+        <section class="hero-section">
+            <div class="hero-card">
+                <div class="hero-badge">头条</div>
+                <h1 class="hero-title">央行宣布新一轮降准政策，释放长期资金约1.2万亿元</h1>
+                <p class="hero-summary">中国人民银行决定下调金融机构存款准备金率0.5个百分点，预计将释放长期资金约1.2万亿元，进一步支持实体经济发展，市场流动性将得到显著改善。</p>
+                <div class="hero-meta">
+                    <span class="tag macro">宏观经济</span>
+                    <span class="time">2026-03-08 14:30</span>
+                    <span class="source">新华财经</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="content-grid">
+            <!-- 新闻列表 -->
+            <section class="news-section">
+                <div class="section-header">
+                    <h2>最新资讯</h2>
+                    <div class="filter-tabs">
+                        <button class="filter-btn active" data-filter="all">全部</button>
+                        <button class="filter-btn" data-filter="hot">热门</button>
+                        <button class="filter-btn" data-filter="latest">最新</button>
+                    </div>
+                </div>
+                <div class="news-list" id="newsList">
+                    <!-- 新闻卡片由 JS 动态渲染 -->
+                </div>
+            </section>
+
+            <!-- 右侧边栏 -->
+            <aside class="sidebar">
+                <!-- 市场概览 -->
+                <div class="widget market-widget">
+                    <h3 class="widget-title">市场概览</h3>
+                    <div class="market-list" id="marketList">
+                        <!-- 由 JS 动态渲染 -->
+                    </div>
+                </div>
+
+                <!-- 热门话题 -->
+                <div class="widget hot-topics">
+                    <h3 class="widget-title">🔥 热门话题</h3>
+                    <ol class="topic-list" id="topicList">
+                        <!-- 由 JS 动态渲染 -->
+                    </ol>
+                </div>
+
+                <!-- 快讯 -->
+                <div class="widget flash-news">
+                    <h3 class="widget-title">⚡ 7x24快讯</h3>
+                    <div class="flash-list" id="flashList">
+                        <!-- 由 JS 动态渲染 -->
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>关于我们</h4>
+                    <p>财经快讯致力于为投资者提供最及时、最专业的金融财经资讯服务。</p>
+                </div>
+                <div class="footer-col">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="#">股票行情</a></li>
+                        <li><a href="#">基金净值</a></li>
+                        <li><a href="#">外汇牌价</a></li>
+                        <li><a href="#">期货数据</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>联系方式</h4>
+                    <ul>
+                        <li>邮箱：contact@financenews.com</li>
+                        <li>电话：400-888-9999</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 财经快讯 All Rights Reserved. 仅供学习参考，不构成投资建议。</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
